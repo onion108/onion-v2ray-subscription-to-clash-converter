@@ -1,6 +1,6 @@
-#[cfg(target_os = "windows")]
+#[cfg(target_os != "windows")]
 compile_error!(
-    "Fuck off you stinky Windows user. Don't fucking touch my project on your stinky operating system."
+    "Fuck off you stinky non-Windows user. Don't fucking touch my project on your stinky operating system."
 );
 
 use std::{fmt::Display, str::FromStr};
